@@ -1,0 +1,303 @@
+/* -----------------------------------
+   GLOBAL STYLES
+----------------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* New Color Palette */
+:root {
+  --primary: #6ec8aa;
+  --accent: #ff9900;
+  --bg-light: #1ce8e400;
+  --text-dark: #1a1a1a;
+  --muted: #1d67b1df;
+}
+
+body {
+  overflow-x: hidden;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+/* -----------------------------------
+   HEADER
+----------------------------------- */
+#header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--primary);
+  padding: 20px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+#header-img {
+  height: 100px;
+  width: auto;
+}
+
+ul {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+li {
+  list-style: none;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: var(--bg-light);
+  font-size: 1.1rem;
+  padding: 10px 15px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  background-color: var(--accent);
+  color: var(--primary);
+  box-shadow: 0 4px 12px rgba(255, 153, 0, 0.3);
+}
+
+/* -----------------------------------
+   FORM SECTION
+----------------------------------- */
+#forms {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+#form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+input {
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: 1.5px solid var(--primary);
+  outline: none;
+  transition: 0.2s;
+}
+
+input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 5px rgba(255, 153, 0, 0.4);
+}
+
+#email {
+  width: 40%;
+  max-width: 400px;
+}
+
+#submit {
+  width: 30%;
+  max-width: 200px;
+  background-color: var(--accent);
+  color: #fff;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+  border-radius: 7px;
+  padding: 10px 0;
+}
+
+#submit:hover {
+  background-color: var(--primary);
+  transform: scale(1.05);
+}
+
+/* -----------------------------------
+   INFO SECTION
+----------------------------------- */
+#info {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.information {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 20px;
+}
+
+.in {
+  max-width: 600px;
+  text-align: left;
+}
+
+/* -----------------------------------
+   VIDEO SECTION
+----------------------------------- */
+#videos {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+#video {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+
+/* -----------------------------------
+   OFFERS SECTION
+----------------------------------- */
+#offers {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 50px 20px;
+}
+
+.offer {
+  background-color: var(--primary);
+  color: #13d0d0;
+  width: 300px;
+  padding: 20px;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.offer:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+.guitar {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.name {
+  font-weight: 600;
+  margin: 15px 0 5px;
+}
+
+.price {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+button {
+  width: 60%;
+  padding: 10px;
+  background-color: var(--accent);
+  color: #e31212;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background-color: var(--primary);
+  transform: scale(1.05);
+}
+
+/* -----------------------------------
+   FOOTER
+----------------------------------- */
+#cr {
+  background-color: var(--muted);
+  text-align: center;
+  padding: 25px 10px;
+  font-size: 0.9rem;
+}
+
+.privacy {
+  text-decoration: none;
+  color: var(--primary);
+  margin: 0 8px;
+}
+
+hr {
+  height: 2px;
+  background-color: var(--accent);
+  border: none;
+  margin: 20px 0;
+}
+
+/* -----------------------------------
+   RESPONSIVE DESIGN
+----------------------------------- */
+@media (max-width: 900px) {
+  #header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  ul {
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px 0;
+  }
+
+  #email {
+    width: 70%;
+  }
+
+  #submit {
+    width: 50%;
+  }
+
+  .offer {
+    width: 80%;
+  }
+
+  .information {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .in {
+    width: 90%;
+  }
+}
+
+@media (max-width: 500px) {
+  .title {
+    font-size: 1.4rem;
+  }
+
+  .nav-link {
+    font-size: 1rem;
+  }
+
+  #header-img {
+    height: 80px;
+  }
+
+  button,
+  #submit {
+    font-size: 0.9rem;
+  }
+}

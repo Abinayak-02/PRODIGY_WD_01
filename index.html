@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Premium Guitar Store</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* ===== Basic Reset ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: #fdfcfb;
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    /* ===== Header ===== */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: #222;
+      color: white;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header img {
+      height: 60px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #ffb703;
+    }
+
+    /* ===== Hero Section ===== */
+    .hero {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                  url('guitar-bg.jpg') center/cover no-repeat;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+    }
+
+    .hero input[type="email"] {
+      padding: 10px 15px;
+      border: none;
+      border-radius: 5px;
+      outline: none;
+      width: 250px;
+    }
+
+    .hero input[type="submit"] {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      margin-left: 10px;
+      background: #ffb703;
+      color: #222;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .hero input[type="submit"]:hover {
+      background: #ffd166;
+    }
+
+    /* ===== Info Section ===== */
+    #info {
+      padding: 80px 10%;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 40px;
+      text-align: center;
+    }
+
+    .info-box img {
+      height: 80px;
+      margin-bottom: 20px;
+    }
+
+    .info-box h2 {
+      color: #ffb703;
+      margin-bottom: 10px;
+    }
+
+    /* ===== Video Section ===== */
+    #videos {
+      background: #fafafa;
+      padding: 80px 10%;
+      text-align: center;
+    }
+
+    #videos h2 {
+      color: #222;
+      margin-bottom: 30px;
+    }
+
+    .video-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    iframe {
+      border-radius: 10px;
+      width: 350px;
+      height: 200px;
+    }
+
+    /* ===== Offers Section ===== */
+    #offers {
+      padding: 80px 10%;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .offer {
+      background: rgb(22, 208, 237);
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .offer:hover {
+      transform: translateY(-5px);
+    }
+
+    .offer img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .offer h3 {
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    .offer .price {
+      color: #ff6f00;
+      font-size: 1.1rem;
+      margin-bottom: 10px;
+    }
+
+    .offer button {
+      padding: 10px 20px;
+      border: none;
+      background: #ffb703;
+      color: #222;
+      font-weight: bold;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .offer button:hover {
+      background: #ffd166;
+    }
+
+    /* ===== Footer ===== */
+    footer {
+      background: #222;
+      color: white;
+      padding: 25px 10%;
+      text-align: center;
+    }
+
+    footer a {
+      color: #ffb703;
+      margin: 0 10px;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 2.2rem; }
+      .hero p { font-size: 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="logo.png" alt="Guitar Store Logo" />
+    <nav>
+      <ul>
+        <li><a href="#info">About</a></li>
+        <li><a href="#videos">Playthrough</a></li>
+        <li><a href="#offers">Shop</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Find Your Perfect Guitar</h1>
+    <p>Premium guitars made with the finest tonewoods & craftsmanship.</p>
+    <form>
+      <input type="email" placeholder="Enter your email" required />
+      <input type="submit" value="Get Started" />
+    </form>
+  </section>
+
+  <section id="info">
+    <div class="info-box">
+      <img src="guitar.png" alt="Premium Materials" />
+      <h2>Premium Materials</h2>
+      <p>We use the finest locally sourced woods to ensure top quality sound and durability.</p>
+    </div>
+
+    <div class="info-box">
+      <img src="delivery.png" alt="Fast Shipping" />
+      <h2>Fast Shipping</h2>
+      <p>Receive your order quickly with our trusted delivery partners and free returns.</p>
+    </div>
+
+    <div class="info-box">
+      <img src="quality.png" alt="Quality Assurance" />
+      <h2>Quality Assurance</h2>
+      <p>Each instrument is carefully checked, tuned, and approved before it reaches you.</p>
+    </div>
+  </section>
+
+  <section id="videos">
+    <h2>See the Quality in Action</h2>
+    <div class="video-container">
+      
+      <iframe src="https://www.youtube.com/embed/zhmD8UwoglU" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <section id="offers">
+    <div class="offer">
+      <img src="hello.jpg" alt="Yamaha F280" />
+      <h3>Yamaha F280 Acoustic Guitar</h3>
+      <p class="price"><del>₹8,999</del> <strong>₹6,990</strong></p>
+      <button>Buy Now</button>
+    </div>
+
+    <div class="offer">
+      <img src="electricguitar.jpg" alt="Vault ST1" />
+      <h3>Vault ST1 Electric Guitar</h3>
+      <p class="price"><del>₹13,999</del> <strong>₹9,990</strong></p>
+      <button>Buy Now</button>
+    </div>
+
+    <div class="offer">
+      <img src="image.jpg" alt="Vault EA20 Kit" />
+      <h3>Vault EA20 Guitar Kit</h3>
+      <p class="price"><del>₹9,999</del> <strong>₹4,669</strong></p>
+      <button>Buy Now</button>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <p>© 2025 Premium Guitar Store | All Rights Reserved</p>
+    <p>
+      <a href="#">Privacy Policy</a> |
+      <a href="#">Terms</a> |
+      <a href="#">Contact</a>
+    </p>
+  </footer>
+
+</body>
+</html>
